@@ -1,0 +1,19 @@
+PASS: Health / SQLite
+PASS: Home and formatting assets
+PASS: Signup
+PASS: Save/load state
+PASS: Logout and login
+PASS: PDF extraction
+PASS: Image OCR
+PASS: Notes
+PASS: Topic-only notes
+PASS: Markdown-wrapped JSON
+PASS: MCQ
+PASS: Exam Markdown
+PASS: Hindi chat
+PASS: 503 model fallback
+PASS: Reject incomplete notes
+PASS: Reject invalid MCQ
+PASS: 503 handling
+PASS: 429 handling
+Failures: []
